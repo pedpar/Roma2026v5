@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#24352f"><meta name="description" content="Itinerario e audioguide di Roma dal 6 al 9 dicembre 2026"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>Roma · Itinerario</title>
+</head>
+<body>
+<header class="top"><div class="brand"><div class="mark">R</div><div><div class="eyebrow">VIAGGIO · 6—9 DICEMBRE 2026</div><h1>Roma, giorno per giorno</h1></div></div><button id="settingsBtn" class="iconbtn" aria-label="Impostazioni">⚙</button></header>
+<main><section class="intro"><p>Quattro giorni tra arte, passeggiate e serate romane.</p><div class="offline" id="offlineState">● Verifica connessione…</div></section>
+<nav id="dayNav" class="daynav" aria-label="Giornate"></nav>
+<section class="dayhead"><div><div class="eyebrow" id="dayDate"></div><h2 id="dayTitle"></h2><p id="daySummary"></p></div><button id="mapToggle" class="secondary">⌖ Apri mappa</button></section>
+<section id="mapPanel" class="map-panel hidden"><div id="map"></div><p class="mapnote">La mappa mostra le tappe. Per ogni tappa puoi aprire in Google Maps il percorso reale dal punto precedente. Le mappe online richiedono connessione.</p></section>
+<section id="stops" class="stops"></section>
+<section class="guide-section"><div class="guide-heading"><div class="eyebrow">DA SCOPRIRE</div><h2>Monumenti e opere d’arte</h2><p>Schede di approfondimento con immagini e audioguide di circa un minuto.</p></div><div id="guideGrid" class="guidegrid"></div></section>
+<section class="bottomnote"><strong>Promemoria</strong><p>Orari di chiese, trasporti e accessi possono cambiare, soprattutto nei giorni festivi. Ricontrolla gli avvisi ufficiali prima di partire.</p></section>
+</main>
+<dialog id="settings"><form method="dialog"><div class="dialoghead"><h2>Impostazioni private</h2><button class="iconbtn" value="cancel" aria-label="Chiudi">✕</button></div><p>L'indirizzo dell'alloggio viene salvato solo in questo browser (non nel repository pubblico).</p><label for="homeAddress">Casa / alloggio a Roma</label><input id="homeAddress" type="text" placeholder="Indirizzo completo, oppure coordinate «41.89, 12.49»"><div class="dialogactions"><button type="button" class="secondary" id="clearHome">Cancella</button><button class="primary" id="saveHome" value="default">Salva indirizzo</button></div><small>Usato come punto di partenza e arrivo per i collegamenti Google Maps.</small></form></dialog>
+<footer>Progetto personale · mappe © OpenStreetMap contributors</footer>
+</body><script src="places.js"></script><script src="app.js"></script><script>if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));}</script></html>
